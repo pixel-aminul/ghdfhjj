@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Learn Tabs Sequence</title>
+</head>
+<body>
+
+  <!-- =======================================================
+       1. HTML SECTION (Yahan buttons aur dabbe hain)
+       ======================================================= -->
+
+  <!-- BUTTONS -->
+  <button onclick="changingsection('all')">All</button>       
+  <button onclick="changingsection('images')">Images</button>
+  <button onclick="changingsection('videos')">videos</button>        
+  <!-- SAHI KIYA: Bracket aur text ko ek dum sahi format me likha -->
+  
+
+  <!-- CONTAINERS -->
+  <div id="all">
+    <h3>All Search Results Here</h3> 
+  </div>
+  
+  <div id="images">
+    <h3>Images Section Here</h3>     
+  </div>
+  
+  <!-- SAHI KIYA: Videos ka dabba yahan jodna baki tha -->
+  <div id="videos">
+    <h3>videos section here</h3>
+  </div>
+
+
+  <!-- =======================================================
+       2. CSS SECTION (Shuru me chhipane ke liye)
+       ======================================================= -->
+  <style>
+    /* SAHI KIYA: Shuru me images aur videos dono ko chhipa diya */
+    #images, #videos { 
+      display: none; 
+    }
+    
+    button { 
+      font-size: 16px;       
+      padding: 5px 10px;     
+      cursor: pointer;       
+    }
+  </style>
+
+
+  <!-- =======================================================
+       3. JAVASCRIPT SECTION (Dimaag / Logic)
+       ======================================================= -->
+  <script>
+    /* SAHI KIYA: Yahan naam badal kar aapke mutabik 'changingsection' kiya */
+    function changingsection(sectionId) {
+      
+      // STEP A: Teeno dabbo ko pehle gayab (none) karo
+      document.getElementById('all').style.display = 'none';    
+      document.getElementById('images').style.display = 'none'; 
+      docunent.getelementbyid('viedos').style.display='none' ; /* SAHI KIYA: Videos hide karne ki line */
+      
+      // STEP B: Jo click hua, bas usko dikhao
+      document.getElementById(sectionId).style.display = 'block'; 
+    }
+  </script>
+
+</body>
+</html>
